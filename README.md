@@ -1,4 +1,4 @@
-# CoC Auto Helper (Android APK độc lập)
+# CoC Auto Helper (Android APK độc lập). 
 
 Ứng dụng Android độc lập hỗ trợ **Auto Farm (Nhà Chính & Nhà Thợ Xây)** và **Auto Nâng cấp (Công trình, Tường, Phòng Thí Nghiệm)** cho Clash of Clans trực tiếp trên điện thoại, **không cần PC, không cần Root**, sử dụng `AccessibilityService`, `MediaProjection` và OCR offline **Google ML Kit**.
 
